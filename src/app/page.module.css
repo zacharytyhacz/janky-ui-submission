@@ -1,0 +1,80 @@
+.page {
+  --background: #fafafa;
+  --foreground: #fff;
+
+  --text-primary: #000;
+  --text-secondary: #666;
+
+  --button-primary-hover: #383838;
+  --button-secondary-hover: #f2f2f2;
+  --button-secondary-border: #ebebeb;
+
+  min-height: 100vh;
+  font-family: var(--font-geist-sans);
+  background-color: var(--background);
+  min-width: 110%;
+  height: 5000px;
+}
+
+.main h1 {
+  text-align: center;
+  margin-top: 32px;
+  color: yellow;
+}
+
+.main label {
+  color: yellow;
+  cursor: progress;
+}
+.main label:focus-within {
+  color: red;
+}
+.main label sub {
+  color: red;
+}
+
+.main input {
+  display: block;
+  padding: 24px;
+  cursor: progress;
+}
+
+.ad {
+  width: 100vw;
+  margin-right: auto;
+  background: blue;
+  color: red;
+  animation: ad-animation 0.3s infinite alternate;
+  padding: 24px;
+}
+
+.modal {
+  position: fixed;
+  background: rgba(0, 0, 0, 0.1);
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.close {
+  position: fixed;
+  top: 0;
+  right: 8px;
+  background: none;
+}
+
+@keyframes ad-animation {
+  0% {
+    background: blue;
+    color: red;
+  }
+  50% {
+    background: red;
+    color: blue;
+  }
+  100% {
+    background: blue;
+    color: red;
+  }
+}
